@@ -1,0 +1,51 @@
+.footer {
+    background-color: #fff; /* نفس خلفية الهيدر */
+  color: var(--dark); 
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo img {
+  width: 100px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: var(--gold);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-social a {
+  margin: 0 8px;
+  color: var(--gold);
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPC</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/services.css" />
+    <link rel="stylesheet" href="css/portfolio.css" />
+    <link rel="stylesheet" href="css/team.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <img src="/images/ipclogo.jpg" alt="اللوجو" />
+        </div>
+
+        <nav class="nav-links">
+          <a href="#about">من نحن</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#portfolio">أعمالنا</a>
+          <a href="#team">الفريق</a>
+          <button class="contact-btn">تواصل معنا</button>
+        </nav>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#portfolio">أعمالنا</a>
+        <a href="#team">الفريق</a>
+        <button class="contact-btn">تواصل معنا</button>
+      </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1>نصنع حلول برمجية مبتكرة لشركتك</h1>
+          <p>
+            فريق من مهندسي البرمجيات المتخصصين في تطوير مواقع، تطبيقات، وأنظمة
+            ذكية.
+          </p>
+          <button class="btn-primary">ابدأ مشروعك الآن</button>
+        </div>
+        <div class="hero-image">
+          <img src="/images/HeroImage.svg" alt="Hero Image" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <h2>من نحن</h2>
+        <hr class="about-divider" />
+        <p>
+          نحن فريق من مهندسي البرمجيات المتخصصين في تطوير مواقع، تطبيقات، وأنظمة
+          ذكية تهدف لتحسين تجربة العملاء ورفع مستوى أعمال شركتك. نضع الابتكار
+          والجودة في صميم كل مشروع نقوم به.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="services-section">
+      <div class="services-container">
+        <h2>خدماتنا</h2>
+        <hr class="services-divider" />
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>تطوير المواقع</h3>
+            <p>تصميم وتطوير مواقع احترافية تفاعلية لتلبية احتياجات عملك.</p>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>تطبيقات الهواتف</h3>
+            <p>بناء تطبيقات أندرويد وiOS مبتكرة وسهلة الاستخدام.</p>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">🛠️</div>
+            <h3>أنظمة ذكية</h3>
+            <p>تطوير أنظمة برمجية ذكية لتحسين أداء وإدارة شركتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+      <div class="portfolio-container">
+        <h2>أعمالنا</h2>
+        <hr class="portfolio-divider" />
+        <div class="portfolio-grid">
+          <!-- Project Card 1 -->
+          <div class="project-card">
+            <img
+              src="https://static-cse.canva.com/_next/static/assets/OG_Generic_Create_w1200xh630_71ae155415c8df1531b1f6c71d79f6a7e2bf8264e02e068323d00527b9639b15.jpg"
+              alt="Project 1"
+            />
+            <h3>مشروع الموقع التجاري</h3>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-card">
+            <img
+              src="https://static-cse.canva.com/_next/static/assets/OG_Generic_Create_w1200xh630_71ae155415c8df1531b1f6c71d79f6a7e2bf8264e02e068323d00527b9639b15.jpg"
+              alt="Project 1"
+            />
+            <h3>تطبيق الهاتف الذكي</h3>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-card">
+            <img
+              src="https://static-cse.canva.com/_next/static/assets/OG_Generic_Create_w1200xh630_71ae155415c8df1531b1f6c71d79f6a7e2bf8264e02e068323d00527b9639b15.jpg"
+              alt="Project 1"
+            />
+            <h3>نظام إدارة الشركات</h3>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="project-card">
+            <img
+              src="https://static-cse.canva.com/_next/static/assets/OG_Generic_Create_w1200xh630_71ae155415c8df1531b1f6c71d79f6a7e2bf8264e02e068323d00527b9639b15.jpg"
+              alt="Project 1"
+            />
+            <h3>منصة التعليم الإلكتروني</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="team-section">
+      <div class="team-container">
+        <h2>فريقنا</h2>
+        <hr class="team-divider" />
+        <div class="team-grid">
+          <!-- Member 1 -->
+          <div class="team-card">
+            <img src="/images/mohamed_hesham.png" alt="Member 1" />
+            <h3>محمد هشام</h3>
+            <p>مهندس برمجيات</p>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="team-card">
+            <img src="/images/mohamed_hesham.png" alt="Member 2" />
+            <h3>يوسف علي</h3>
+            <p>مصمم واجهات</p>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="team-card">
+            <img src="/images/mohamed_hesham.png" alt="Member 3" />
+            <h3>سارة خالد</h3>
+            <p>مدير مشاريع</p>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="team-card">
+            <img src="/images/mohamed_hesham.png" alt="Member 4" />
+            <h3>أحمد سمير</h3>
+            <p>مطور تطبيقات</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <h2>تواصل معنا</h2>
+        <hr class="contact-divider" />
+        <p>هل لديك سؤال أو مشروع؟ تواصل معنا مباشرة عبر واتساب!</p>
+
+        <div class="contact-buttons">
+          <a
+            href="https://wa.me/1234567890"
+            target="_blank"
+            class="contact-btn"
+          >
+            <i class="fa fa-whatsapp"></i> تواصل عبر واتساب
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <img src="/images/ipclogo.jpg" alt="Logo" />
+        </div>
+        <div class="footer-links">
+          <a href="#about">من نحن</a>
+          <a href="#services">خدماتنا</a>
+          <a href="#portfolio">أعمالنا</a>
+          <a href="#team">الفريق</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://wa.me/1234567890" target="_blank"
+            ><i class="fa fa-whatsapp"></i
+          ></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-facebook"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2025 IPC. كل الحقوق محفوظة.</p>
+    </footer>
+  </body>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("mobileMenu").classList.toggle("show");
+    }
+  </script>
+</html>

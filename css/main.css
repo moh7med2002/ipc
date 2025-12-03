@@ -1,0 +1,33 @@
+:root {
+  --primary: #3c4d87;
+  --gold: #b48e51;
+  --dark: #1a1a1a;
+  --light: #f7f7f7;
+}
+
+body{
+  overflow-x: hidden;
+  background-color: var(--light); /* خلفية فاتحة جدًا */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Buttons */
+.btn-primary {
+  background: var(--gold);
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+

@@ -1,0 +1,135 @@
+:root {
+  --primary: #3c4d87;
+  --gold: #b48e51;
+  --dark: #1a1a1a;
+  --light: #f7f7f7;
+}
+
+/* Header */
+header {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.logo img {
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .logo img {
+    width: 90px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo img {
+    width: 80px;
+  }
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 16px;
+  color: var(--dark);
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+/* تكبير حجم النص على الشاشات الكبيرة */
+@media (min-width: 1200px) {
+  .nav-links a {
+    font-size: 18px;
+  }
+  .contact-btn {
+    font-size: 17px;
+    padding: 12px 24px;
+  }
+}
+
+/* Contact Button */
+.contact-btn {
+  background: var(--gold);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  opacity: 0.9;
+}
+
+/* Mobile Icon */
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+  color: var(--primary);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #fff;
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+
+.mobile-menu a {
+  padding: 12px 0;
+  text-decoration: none;
+  color: var(--dark);
+  border-bottom: 1px solid #eee;
+}
+
+.mobile-menu button {
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .mobile-menu.show {
+    display: flex;
+  }
+}
